@@ -16,7 +16,7 @@ const TABS = [
 type TabId = (typeof TABS)[number]['id'];
 
 export default function App() {
-  const { customers, accounts, assets, trades, transactions, loading, error, refresh, balanceFor } = useBankData();
+  const { customers, assets, trades, transactions, loading, error, refresh, balanceFor } = useBankData();
   const quotes = useMarket(assets);
   const [tab, setTab] = useState<TabId>('dashboard');
 

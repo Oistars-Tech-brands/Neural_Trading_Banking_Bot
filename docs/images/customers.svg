@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" rx="24" fill="#020617"/>
+  <rect x="24" y="24" width="912" height="492" rx="18" fill="#0f172a" stroke="#334155"/>
+  <text x="56" y="76" fill="#e2e8f0" font-family="Arial" font-size="24" font-weight="700">Customer Management</text>
+  <rect x="56" y="104" width="300" height="46" rx="10" fill="#111827" stroke="#334155"/>
+  <text x="76" y="133" fill="#64748b" font-family="Arial" font-size="15">Search customers...</text>
+  <rect x="758" y="104" width="146" height="46" rx="10" fill="#0891b2"/>
+  <text x="786" y="133" fill="#fff" font-family="Arial" font-size="15" font-weight="700">+ New customer</text>
+  <rect x="56" y="172" width="848" height="316" rx="12" fill="#111827" stroke="#334155"/>
+  <g fill="#94a3b8" font-family="Arial" font-size="13" font-weight="700"><text x="76" y="204">CUSTOMER</text><text x="430" y="204">TIER</text><text x="570" y="204">STATUS</text><text x="790" y="204">BALANCE</text></g>
+  <g stroke="#334155"><line x1="56" y1="220" x2="904" y2="220"/><line x1="56" y1="292" x2="904" y2="292"/><line x1="56" y1="364" x2="904" y2="364"/><line x1="56" y1="436" x2="904" y2="436"/></g>
+  <g fill="#e2e8f0" font-family="Arial" font-size="15"><text x="76" y="258">Jordan Rivers</text><text x="76" y="330">Priya Shah</text><text x="76" y="402">Marco Silva</text></g>
+  <g fill="#64748b" font-family="Arial" font-size="12"><text x="76" y="278">jordan@example.com</text><text x="76" y="350">priya@example.com</text><text x="76" y="422">marco@example.com</text></g>
+  <g fill="#22d3ee" font-family="Arial" font-size="13"><rect x="430" y="238" width="74" height="28" rx="14" fill="#164e63"/><text x="445" y="257" fill="#67e8f9">Private</text><rect x="430" y="310" width="74" height="28" rx="14" fill="#78350f"/><text x="442" y="329" fill="#fde68a">Premium</text><rect x="430" y="382" width="74" height="28" rx="14" fill="#334155"/><text x="438" y="401" fill="#cbd5e1">Standard</text></g>
+  <g fill="#34d399" font-family="Arial" font-size="13"><circle cx="578" cy="252" r="5"/><text x="592" y="257">Active</text><circle cx="578" cy="324" r="5"/><text x="592" y="329">Active</text><circle cx="578" cy="396" r="5" fill="#94a3b8"/><text x="592" y="401" fill="#94a3b8">Dormant</text></g>
+  <g fill="#f8fafc" font-family="Arial" font-size="15" font-weight="700" text-anchor="end"><text x="884" y="257">$240,000.00</text><text x="884" y="329">$96,500.00</text><text x="884" y="401">$18,200.00</text></g>
+</svg>

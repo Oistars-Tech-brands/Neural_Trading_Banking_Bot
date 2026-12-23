@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import type { Customer, LiveQuote } from '@/lib/supabase';
 import { supabase } from '@/lib/supabase';
-import { fmtMoney, fmtPrice, priceOf } from '@/lib/market';
+import { fmtMoney, fmtPrice } from '@/lib/market';
 import { Field, inputCls } from '@/components/Modal';
 import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
 
@@ -42,7 +42,7 @@ export default function Trading({ quotes, customers, balanceFor, trades, refresh
     setSubmitting(true);
     setFeedback(null);
     try {
-      const { data, error } = await supabase
+      const { error } = await supabase
         .from('trades')
         .insert({
           customer_id: customerId,

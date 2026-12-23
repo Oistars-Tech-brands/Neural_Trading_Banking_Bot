@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" rx="24" fill="#020617"/>
+  <rect x="24" y="24" width="912" height="492" rx="18" fill="#0f172a" stroke="#334155"/>
+  <text x="56" y="76" fill="#e2e8f0" font-family="Arial" font-size="24" font-weight="700">Trading Dashboard</text>
+  <g fill="#1e293b" stroke="#334155">
+    <rect x="56" y="104" width="205" height="92" rx="12"/><rect x="277" y="104" width="205" height="92" rx="12"/>
+    <rect x="498" y="104" width="205" height="92" rx="12"/><rect x="719" y="104" width="185" height="92" rx="12"/>
+  </g>
+  <g fill="#94a3b8" font-family="Arial" font-size="14"><text x="76" y="132">Assets under management</text><text x="297" y="132">Active customers</text><text x="518" y="132">24h trade volume</text><text x="739" y="132">Trades</text></g>
+  <g fill="#f8fafc" font-family="Arial" font-size="28" font-weight="700"><text x="76" y="174">$2.4M</text><text x="297" y="174">128</text><text x="518" y="174">$486K</text><text x="739" y="174">842</text></g>
+  <rect x="56" y="220" width="580" height="260" rx="12" fill="#111827" stroke="#334155"/>
+  <text x="76" y="258" fill="#f8fafc" font-family="Arial" font-size="18" font-weight="700">Live market</text>
+  <g fill="#1e293b" stroke="#334155"><rect x="76" y="278" width="120" height="178" rx="10"/><rect x="208" y="278" width="120" height="178" rx="10"/><rect x="340" y="278" width="120" height="178" rx="10"/><rect x="472" y="278" width="120" height="178" rx="10"/></g>
+  <g fill="#e2e8f0" font-family="Arial" font-size="15" font-weight="700"><text x="92" y="308">AAPL</text><text x="224" y="308">NVDA</text><text x="356" y="308">BTC</text><text x="488" y="308">EUR</text></g>
+  <g fill="#34d399" font-family="Arial" font-size="13"><text x="92" y="330">+1.24%</text><text x="224" y="330">+2.08%</text><text x="356" y="330">+0.74%</text><text x="488" y="330">+0.31%</text></g>
+  <g fill="none" stroke="#22d3ee" stroke-width="3"><polyline points="92,392 122,370 150,382 180,342"/><polyline points="224,398 254,360 280,370 312,330"/><polyline points="356,402 386,386 416,348 452,336"/><polyline points="488,400 518,378 548,390 572,352"/></g>
+  <rect x="660" y="220" width="244" height="260" rx="12" fill="#111827" stroke="#334155"/>
+  <text x="680" y="258" fill="#f8fafc" font-family="Arial" font-size="18" font-weight="700">Top movers</text>
+  <g fill="#94a3b8" font-family="Arial" font-size="14"><text x="680" y="298">NVDA</text><text x="680" y="346">AAPL</text><text x="680" y="394">BTC</text></g>
+  <g fill="#34d399" font-family="Arial" font-size="14" font-weight="700"><text x="830" y="298">+2.08%</text><text x="830" y="346">+1.24%</text><text x="830" y="394">+0.74%</text></g>
+</svg>

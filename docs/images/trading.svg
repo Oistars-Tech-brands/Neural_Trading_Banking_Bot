@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" rx="24" fill="#020617"/>
+  <rect x="24" y="24" width="912" height="492" rx="18" fill="#0f172a" stroke="#334155"/>
+  <rect x="56" y="56" width="276" height="428" rx="12" fill="#111827" stroke="#334155"/>
+  <text x="76" y="96" fill="#f8fafc" font-family="Arial" font-size="20" font-weight="700">Order ticket</text>
+  <g fill="#94a3b8" font-family="Arial" font-size="13"><text x="76" y="128">Customer</text><text x="76" y="192">Asset</text><text x="215" y="192">Quantity</text></g>
+  <g fill="#1e293b" stroke="#334155"><rect x="76" y="138" width="236" height="42" rx="8"/><rect x="76" y="202" width="125" height="42" rx="8"/><rect x="215" y="202" width="97" height="42" rx="8"/></g>
+  <g fill="#cbd5e1" font-family="Arial" font-size="13"><text x="88" y="164">Jordan Rivers</text><text x="88" y="228">AAPL</text><text x="228" y="228">12</text></g>
+  <rect x="76" y="258" width="112" height="42" rx="8" fill="#064e3b" stroke="#10b981"/>
+  <rect x="200" y="258" width="112" height="42" rx="8" fill="#1e293b" stroke="#334155"/>
+  <g fill="#34d399" font-family="Arial" font-size="14" font-weight="700"><text x="112" y="284">BUY</text></g>
+  <g fill="#94a3b8" font-family="Arial" font-size="14" font-weight="700"><text x="238" y="284">SELL</text></g>
+  <rect x="76" y="316" width="236" height="86" rx="10" fill="#0f172a" stroke="#334155"/>
+  <g fill="#94a3b8" font-family="Arial" font-size="13"><text x="90" y="342">Market price</text><text x="90" y="372">Notional</text></g>
+  <g fill="#f8fafc" font-family="Arial" font-size="13" text-anchor="end"><text x="298" y="342">$189.42</text><text x="298" y="372">$2,273.04</text></g>
+  <rect x="76" y="418" width="236" height="46" rx="8" fill="#059669"/>
+  <text x="194" y="447" fill="#fff" font-family="Arial" font-size="15" font-weight="700" text-anchor="middle">BUY 12 AAPL</text>
+  <rect x="356" y="56" width="548" height="428" rx="12" fill="#111827" stroke="#334155"/>
+  <text x="376" y="96" fill="#f8fafc" font-family="Arial" font-size="20" font-weight="700">Trade blotter</text>
+  <g fill="#64748b" font-family="Arial" font-size="12" font-weight="700"><text x="376" y="126">TIME</text><text x="470" y="126">CUSTOMER</text><text x="650" y="126">ASSET</text><text x="735" y="126">SIDE</text><text x="812" y="126">VALUE</text></g>
+  <g stroke="#334155"><line x1="376" y1="142" x2="884" y2="142"/><line x1="376" y1="202" x2="884" y2="202"/><line x1="376" y1="262" x2="884" y2="262"/><line x1="376" y1="322" x2="884" y2="322"/><line x1="376" y1="382" x2="884" y2="382"/></g>
+  <g fill="#cbd5e1" font-family="Arial" font-size="13"><text x="376" y="178">09:42</text><text x="470" y="178">Jordan Rivers</text><text x="650" y="178">AAPL</text><text x="376" y="238">09:38</text><text x="470" y="238">Priya Shah</text><text x="650" y="238">NVDA</text><text x="376" y="298">09:31</text><text x="470" y="298">Marco Silva</text><text x="650" y="298">BTC</text><text x="376" y="358">09:26</text><text x="470" y="358">Jordan Rivers</text><text x="650" y="358">EUR/USD</text></g>
+  <g font-family="Arial" font-size="11" font-weight="700"><text x="735" y="178" fill="#34d399">BUY</text><text x="735" y="238" fill="#34d399">BUY</text><text x="735" y="298" fill="#fb7185">SELL</text><text x="735" y="358" fill="#34d399">BUY</text></g>
+  <g fill="#f8fafc" font-family="Arial" font-size="13" text-anchor="end"><text x="884" y="178">$2,273</text><text x="884" y="238">$4,896</text><text x="884" y="298">$1,140</text><text x="884" y="358">$3,240</text></g>
+</svg>

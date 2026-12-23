@@ -38,7 +38,7 @@ export default function CustomerDetail({
   if (!customer) return null;
 
   const handleCash = async (kind: 'deposit' | 'withdrawal') => {
-    if (!customer || !balance || balance < 0) return;
+    if (!customer || balance == null || balance < 0) return;
     const amount = Number(cashAmount);
     if (!amount || amount <= 0) return;
     if (kind === 'withdrawal' && amount > balance) {

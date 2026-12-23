@@ -4,7 +4,7 @@ import { supabase } from '@/lib/supabase';
 import { fmtMoney } from '@/lib/market';
 import { Field, inputCls, Modal } from '@/components/Modal';
 import CustomerDetail from '@/components/CustomerDetail';
-import { Plus, Search, Trash2, UserRound } from 'lucide-react';
+import { Pencil, Plus, Search, Trash2, UserRound } from 'lucide-react';
 
 interface Props {
   customers: Customer[];
@@ -150,22 +150,13 @@ export default function Customers({ customers, balanceFor, refresh, trades, tran
   };
 
   const moveMoney = async (customerId: string, kind: 'deposit' | 'withdrawal', amount: number) => {
-    const current = balanceFor(customerId);
-    const delta = kind === 'deposit' ? amount : -amount;
-    const { error: accErr } = await supabase
-      .from('accounts')
-      .update({ balance: Math.max(0, current + delta) })
-      .eq('customer_id', customerId)
-      .eq('currency', 'USD');
-    if (accErr) throw accErr;
-    const { error: txErr } = await supabase.from('transactions').insert({
-      customer_id: customerId,
-      kind,
-      amount: delta,
-      currency: 'USD',
-      description: kind === 'deposit' ? 'Cash deposit at desk' : 'Cash withdrawal at desk',
+    const { error } = await supabase.rpc('move_customer_cash', {
+      p_customer_id: customerId,
+      p_kind: kind,
+      p_amount: amount,
+      p_description: kind === 'deposit' ? 'Cash deposit at desk' : 'Cash withdrawal at desk',
     });
-    if (txErr) throw txErr;
+    if (error) throw error;
     await refresh();
   };
 
@@ -270,16 +261,28 @@ export default function Customers({ customers, balanceFor, refresh, trades, tran
                   {fmtMoney(balanceFor(c.id))}
                 </td>
                 <td className="px-5 py-3.5 text-right">
-                  <button
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      remove(c);
-                    }}
-                    className="rounded-lg p-1.5 text-slate-500 transition hover:bg-rose-500/10 hover:text-rose-400"
-                    title="Delete customer"
-                  >
-                    <Trash2 size={15} />
-                  </button>
+                  <div className="inline-flex items-center gap-1">
+                    <button
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        openEdit(c);
+                      }}
+                      className="rounded-lg p-1.5 text-slate-500 transition hover:bg-cyan-500/10 hover:text-cyan-400"
+                      title="Edit customer"
+                    >
+                      <Pencil size={15} />
+                    </button>
+                    <button
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        remove(c);
+                      }}
+                      className="rounded-lg p-1.5 text-slate-500 transition hover:bg-rose-500/10 hover:text-rose-400"
+                      title="Delete customer"
+                    >
+                      <Trash2 size={15} />
+                    </button>
+                  </div>
                 </td>
               </tr>
             ))}
